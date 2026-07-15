@@ -2,9 +2,9 @@
 
 ## Junior .NET Backend Developer
 
-Bilgisayar Programcılığı mezunuyum. C# ve .NET ekosisteminde backend geliştirme alanında kendimi geliştiriyorum. Microsoft SQL Server, ADO.NET ve Windows Forms ile projeler geliştirdim.
+Bilgisayar Programcılığı mezunuyum. C# ve .NET teknolojileri ile backend geliştirme üzerine çalışıyorum. MSSQL, ADO.NET ve Windows Forms kullanarak masaüstü uygulamalar geliştirdim.
 
-Şu anda modern backend geliştirme, ASP.NET Core Web API ve yazılım mimarileri üzerine çalışıyorum.
+Şu anda ASP.NET Core Web API, Entity Framework Core ve modern backend mimarileri üzerine kendimi geliştiriyorum.
 
 ---
 
