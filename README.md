@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Merhaba, ben Yakup Daş
 
-<!--
-**yakup1665/yakup1665** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Junior .NET Backend Developer
 
-Here are some ideas to get you started:
+Bilgisayar Programcılığı mezunuyum. C# ve .NET ekosisteminde backend geliştirme alanında kendimi geliştiriyorum. Microsoft SQL Server, ADO.NET ve Windows Forms ile projeler geliştirdim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Şu anda modern backend geliştirme, ASP.NET Core Web API ve yazılım mimarileri üzerine çalışıyorum.
+
+---
+
+## 🚀 Kullandığım Teknolojiler
+
+- C#
+- .NET
+- ASP.NET Core
+- ADO.NET
+- Microsoft SQL Server (MSSQL)
+- Git & GitHub
+- HTML & CSS
+- Python (Temel)
+- Linux
+
+---
+
+## 📌 Devam Eden Projeler
+
+- **TaskFlow.API** *(ASP.NET Core Web API)*
+  - Modern backend geliştirme
+  - REST API
+  - Entity Framework Core
+  - JWT Authentication
+  - SQL Server
+
+---
+
+## 📫 İletişim
+
+📧 Email: **dasyakup@outlook.com**
